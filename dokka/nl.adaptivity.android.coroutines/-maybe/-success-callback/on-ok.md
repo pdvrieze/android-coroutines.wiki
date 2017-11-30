@@ -1,0 +1,5 @@
+[android-coroutines](../../../index.md) / [nl.adaptivity.android.coroutines](../../index.md) / [Maybe](../index.md) / [SuccessCallback](index.md) / [onOk](.)
+
+# onOk
+
+`abstract fun onOk(d: T): `[`Unit`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-unit/index.html)
